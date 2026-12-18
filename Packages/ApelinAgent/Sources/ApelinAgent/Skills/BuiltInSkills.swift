@@ -9,23 +9,7 @@ import Foundation
 /// icli, Xrash, iGhostVT, Fila, LookInside's tweak) and roothide's developer
 /// notes; a claim nobody has seen hold on a device stays out.
 enum BuiltInSkills {
-    static let all: [SkillDocument] = [
-        tweakDevelopment,
-        bootstrapPaths,
-        tweakRuntime,
-        preferenceBundle,
-        projectDescription,
-        externalBuild,
-        deviceExecutables,
-        packagingAndInstall,
-        packageDependencies,
-        crashTriage,
-        deviceCLI,
-        gitWorkflow,
-        githubActions,
-        packageRepository,
-        packageDepiction,
-    ]
+    static let all: [SkillDocument] = []
 
     /// Every built-in's name begins `apelin-` (owner, 2026-10-25), so none
     /// is taken for a user's skill of the same subject. Transcripts,
